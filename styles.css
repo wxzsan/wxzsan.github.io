@@ -199,6 +199,8 @@ mjx-container[jax="SVG"] { font-weight: 400; }
 .other-paper-note a:hover { color: var(--link); }
 .other-paper-meta { margin-top: 5px; font-size: 12px; }
 .related-venue { font-family: var(--font-sans); color: var(--faint); font-size: 11.8px; white-space: nowrap; }
+.paper-preprints { display: block; color: var(--faint); }
+.paper-preprints a { white-space: nowrap; }
 .related-category { display: grid; grid-template-columns: 1fr; gap: 13px; }
 .related-category + .related-category { margin-top: 28px; }
 .related-category h5 { color: var(--ink); font-family: var(--font-serif); font-size: 16px; font-weight: 400; line-height: 1.42; }
@@ -225,7 +227,7 @@ html[lang="zh-CN"] .ai-disclosure > p { line-height: 1.75; }
 .publication:last-child { border-bottom: 0; padding-bottom: 0; }
 .pub-year { padding-top: 2px; font-family: var(--font-sans); color: var(--faint); font-size: 12px; font-variant-numeric: tabular-nums; }
 .pub-title { color: var(--ink); text-decoration: none; font-size: 17px; line-height: 1.44; }
-.pub-title:hover { color: var(--link); text-decoration: underline; }
+a.pub-title:hover { color: var(--link); text-decoration: underline; }
 .authors { margin-top: 5px; color: var(--muted); font-size: 14px; line-height: 1.5; }
 .authors strong { color: var(--ink); font-weight: 700; }
 .pub-venue { margin-top: 3px; color: var(--link); font-size: 13.5px; }
